@@ -1,0 +1,8 @@
+{
+  "name": "musubi-story-bot",
+  "private": true,
+  "description": "Otomatik hikâye botu — backend sunucusuna DAHİL DEĞİL (Railway kurulumuna Chromium kütüphanesi girmesin diye ayrı paket)",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
